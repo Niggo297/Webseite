@@ -1,0 +1,156 @@
+/* ================================
+   Performance-Optimierungen
+================================ */
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-strong: #f1f5f9;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --border: #e2e8f0;
+  --shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  --shadow-hover: 0 16px 36px rgba(15, 23, 42, 0.12);
+  --container-width: 980px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+.übermich-container,
+.skills_section,
+.portfolio-container,
+.contact-card {
+  width: min(92%, var(--container-width));
+  margin-left: auto;
+  margin-right: auto;
+  /* Transition nur bei Hover aktivieren für bessere Performance */
+}
+
+.übermich-container:hover,
+.skills_section:hover,
+.portfolio-container:hover,
+.contact-card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-hover);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+/* Modal für alle Geräte */
+.modal {
+  display: none; /* unsichtbar beim Laden */
+  visibility: hidden; /* sicherstellen, dass es nicht klickbar ist */
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  opacity: 0; /* für sanftes Einblenden */
+  transition: opacity 0.2s ease;
+}
+
+.modal.show {
+  display: flex;
+  visibility: visible;
+  opacity: 1;
+}
+
+.modal-swiper {
+  width: 90%;
+  max-width: 700px;
+  max-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal .swiper-slide img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Handy */
+@media (max-width: 768px) {
+  .modal-swiper {
+    max-width: 95%;
+    max-height: 65vh;
+  }
+  .modal .swiper-slide img {
+    max-height: 65vh;
+  }
+}
+
+/* Große Bildschirme */
+@media (min-width: 1200px) {
+  .modal-swiper {
+    max-width: 80%;
+    max-height: 85vh;
+  }
+  .modal .swiper-slide img {
+    max-height: 85vh;
+  }
+}
+
+@media (min-width: 1600px) {
+  .modal-swiper {
+    max-width: 1000px;
+    max-height: 90vh;
+  }
+  .modal .swiper-slide img {
+    max-height: 90vh;
+  }
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10000;
+  opacity: 0; /* unsichtbar beim Laden */
+  transition: opacity 0.2s ease;
+}
+
+.modal.show .close {
+  opacity: 1; /* wird sichtbar, wenn Modal geöffnet */
+}

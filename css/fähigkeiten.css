@@ -1,0 +1,120 @@
+.skills_section {
+  width: 90%;
+  /* flexibel: 90% der Bildschirmbreite */
+  max-width: 1200px;
+  /* optional für große Bildschirme */
+  margin: 100px auto 0 auto;
+  /* oben 100px, horizontal zentriert */
+  text-align: center;
+  padding: 36px 28px;
+  background-color: var(--surface);
+  color: var(--text);
+  box-sizing: border-box;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* Zentriert die Überschrift */
+#überschriftfähigkeiten {
+  margin-bottom: 18px;
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent-soft);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Zentriert die Icons */
+.skills-container {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  justify-content: center;
+}
+
+/* Einzelnes Icon mit Text */
+.skill-item {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.skill-item i {
+  font-size: 64px;
+  /* Größe der Icons anpassen */
+  margin-bottom: 10px;
+  /* Abstand zwischen Icon und Text */
+  transition: transform 0.2s ease-in-out;
+  /* Kleine Animation */
+}
+
+.skill-item i:hover {
+  transform: scale(1.06);
+  /* Vergrößern beim Hover */
+}
+
+.skill-item p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+/* Zentriert die Überschrift */
+#überschriftfähigkeiten {
+  margin-bottom: 18px;
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent-soft);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Zentriert die Icons */
+.skills-container {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  justify-content: center;
+}
+
+/* Einzelnes Icon mit Text */
+.skill-item {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.skill-item i {
+  font-size: 64px;
+  /* Größe der Icons anpassen */
+  margin-bottom: 10px;
+  /* Abstand zwischen Icon und Text */
+  transition: transform 0.2s ease-in-out;
+  /* Kleine Animation */
+}
+
+.skill-item i:hover {
+  transform: scale(1.06);
+  /* Vergrößern beim Hover */
+}
+
+.skill-item p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--text);
+}

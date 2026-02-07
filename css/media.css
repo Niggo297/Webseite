@@ -1,0 +1,70 @@
+@media (max-width: 768px) {
+  #titel-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  #titel {
+    font-size: 1.9rem;
+  }
+
+  .profil-container {
+    display: flex;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+  }
+  .content {
+    height: auto;
+  }
+
+  .profil-bild {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 0;
+    border: var(--accent) 4px solid;
+  }
+
+  /* .header {
+    flex-direction: column;
+    align-items: center;
+  } */
+
+  .header-right {
+    /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px; */
+    display: none;
+  }
+
+  .header-link {
+    margin: 10px 0;
+  }
+
+  .language-btn {
+    margin: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  #überschriftfähigkeiten {
+    font-size: 1.5rem;
+  }
+
+  .skills-grid {
+    gap: 20px;
+  }
+
+  .skill-item i {
+    font-size: 50px;
+  }
+
+  .skill-item p {
+    font-size: 1rem;
+  }
+}

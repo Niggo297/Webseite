@@ -1,0 +1,164 @@
+/* .impressum-section {
+  padding: 40px 20px;
+  width: 100%;
+
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+}
+
+.impressum-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.impressum-section p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+.impressum-section a {
+  color: rgb(110, 202, 238);
+  text-decoration: none;
+}
+
+.impressum-section a:hover {
+  text-decoration: underline;
+} */
+
+/* .impressum-section {
+  padding: 40px 20px;
+  width: 100%;
+  
+  
+ 
+ 
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+  word-wrap: break-word;
+
+  overflow-wrap: break-word;
+  
+}
+
+.impressum-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: wrap;
+}
+
+.impressum-section p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+.impressum-section a {
+  color: rgb(110, 202, 238);
+  text-decoration: none;
+}
+
+.impressum-section a:hover {
+  text-decoration: underline;
+}
+
+
+
+@media (max-width: 768px) {
+  .impressum-section {
+    max-width: 100%;
+
+    padding: 20px 15px;
+  }
+
+  .impressum-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .impressum-section p {
+    font-size: 0.95rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .impressum-section {
+    padding: 15px 10px;
+  }
+
+  .impressum-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .impressum-section p {
+    font-size: 0.9rem;
+  }
+} */
+/* ============================= */
+/* Impressum CSS – komplett neu  */
+/* ============================= */
+
+.impressum-section {
+  width: 100%;
+  /* flexible Breite */
+  max-width: none;
+  /* auf großen Screens begrenzt */
+  margin: 0;
+  /* zentriert */
+  padding: 24px;
+  /* Abstand innen */
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-strong);
+  color: var(--text);
+
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Überschrift */
+.impressum-section h2 {
+  font-size: clamp(1.4rem, 5vw, 1.9rem);
+  /* Minimum, flüssig, Maximum */
+  margin: 0 0 12px;
+  text-align: left;
+  border-bottom: 2px solid var(--accent-soft);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Absätze und Links */
+.impressum-section p {
+  font-size: clamp(0.95rem, 3vw, 1rem);
+  line-height: 1.5;
+  margin: 12px 0;
+  white-space: normal;
+    /* Zeilenumbruch erlaubt */
+    overflow-wrap: anywhere;
+    /* bricht auch bei langen Wörtern */
+    word-break: break-word;
+}
+
+.impressum-section a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.impressum-section a:hover {
+  text-decoration: underline;
+}
+
+/* Responsives Verhalten für kleinere Geräte (optional für Padding) */
+@media (max-width: 768px) {
+  .impressum-section {
+    padding: 18px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .impressum-section {
+    padding: 15px 10px;
+  }
+}

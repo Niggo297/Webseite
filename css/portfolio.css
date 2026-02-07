@@ -1,0 +1,176 @@
+.portfolio-container {
+  margin-top: 100px;
+  padding: 5px;
+  width: 90%;
+  max-width: 1100px;
+
+  background-color: var(--surface);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px;
+  margin-right: 15px;
+  padding-bottom: 60px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  margin-left: auto;
+  margin-right: auto;
+  gap: 1rem;
+}
+
+.textportfolio {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+#überschriftportfolio {
+  text-decoration: none;
+  padding: 10px 0 12px;
+  border-bottom: 2px solid var(--accent-soft);
+  display: inline-block;
+  text-align: center;
+  font-size: 1.8rem;
+}
+.swiper-container-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  /* Bild zentrieren */
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.swiper {
+  width: 250px;
+  /* Bildgröße */
+  height: auto;
+}
+
+.swiper-slide img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Buttons außerhalb des Bildes */
+.swiper-button-prev,
+.swiper-button-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  width: 30px;
+  height: 30px;
+}
+
+.swiper-button-prev {
+  left: -40px;
+}
+
+.swiper-button-next {
+  right: -40px;
+}
+
+.project-cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+
+  justify-content: center;
+  align-items: stretch;
+}
+
+.project-card {
+  flex: 1 1 34%;
+
+  max-width: 400px;
+
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-strong);
+  font-size: 0.9rem;
+}
+
+.swiper {
+  width: 100%;
+  max-width: 250px;
+  position: relative;
+  height: auto;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin: 0.5rem auto 0;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+
+  padding: 2px;
+
+  box-sizing: border-box;
+}
+.swiper-button-prev,
+.swiper-button-next {
+  top: 50%;
+  /* vertikal mittig */
+  transform: translateY(-50%);
+  color: var(--accent);
+  width: 30px;
+  height: 30px;
+}
+
+/* linker Pfeil links neben dem Bild */
+.swiper-button-prev {
+  left: -40px;
+  /* Abstand vom Swiper */
+}
+
+/* rechter Pfeil rechts neben dem Bild */
+.swiper-button-next {
+  right: -40px;
+  /* Abstand vom Swiper */
+}
+
+@media (max-width: 1024px) {
+  .project-card {
+    flex: 1 1 48%;
+  }
+
+  .swiper {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    flex: 1 1 100%;
+  }
+
+  .swiper {
+    max-width: 180px;
+  }
+}
+
+/* --- dein vorhandenes CSS bleibt gleich --- */
+
+@media (max-width: 768px) {
+  .swiper-button-prev {
+    left: -25px;
+  }
+
+  .swiper-button-next {
+    right: -25px;
+  }
+}

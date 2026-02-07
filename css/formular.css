@@ -1,0 +1,179 @@
+/* Abschnitt */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  margin: 100px 0;
+}
+
+/* Card-Design wie Portfolio */
+.contact-card {
+  background-color: var(--surface);
+  padding: 36px;
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 900px;
+  /* gleiche Breite wie deine anderen Container */
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+/* Überschrift */
+.contact-card h2 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent-soft);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Formular */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Name + Email nebeneinander */
+.contact-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.contact-row input {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Inputs + Textarea */
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-strong);
+  color: var(--text);
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.contact-form textarea {
+  min-height: 180px;
+  /* höheres Nachrichtenfeld */
+}
+
+/* Fokus-Effekt */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(176, 122, 139, 0.18);
+}
+
+/* Button */
+.contact-form button {
+  padding: 12px 26px;
+  background-color: var(--accent);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0.6px;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.contact-form button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 22px rgba(37, 99, 235, 0.28);
+}
+
+/* kleiner Helfer / sichtbar */
+.sr-only {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+#char-count {
+  color: var(--muted);
+  font-size: 0.9rem;
+  align-self: flex-start;
+  /* links */
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+#form-status {
+  margin-top: 12px;
+  font-size: 0.95rem;
+}
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  padding-left: 25px;
+  /* Platz für das Pseudo-Häkchen */
+}
+
+.custom-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Rechteck für Häkchen */
+.custom-checkbox .checkmark {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 18px;
+  width: 18px;
+  background-color: var(--surface-strong);
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+}
+
+/* Häkchen wenn aktiviert */
+.custom-checkbox input:checked ~ .checkmark::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Häkchen verschönern: optional hover */
+.custom-checkbox:hover .checkmark {
+  background-color: var(--accent-soft);
+}
